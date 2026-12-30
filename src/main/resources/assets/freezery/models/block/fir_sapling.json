@@ -1,7 +1,0 @@
-{
-  "parent": "block/cross",
-  "textures": {
-    "cross": "freezery:block/fir_sapling_common",
-    "particle": "freezery:block/fir_sapling_common"
-  }
-}

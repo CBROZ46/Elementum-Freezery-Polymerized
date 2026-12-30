@@ -1,7 +1,0 @@
-{
-  "parent": "block/cube_all",
-  "textures": {
-    "all": "freezery:block/chiseled_packed_ice",
-    "particle": "freezery:block/chiseled_packed_ice"
-  }
-}
