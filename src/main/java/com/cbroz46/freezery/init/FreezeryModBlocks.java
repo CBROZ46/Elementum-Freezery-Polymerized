@@ -11,8 +11,6 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.RotatedPillarBlock;
-import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 
 import java.util.function.Function;
@@ -20,9 +18,9 @@ import java.util.function.Function;
 
 public class FreezeryModBlocks {
     public static final Block FIR_PLANKS = register(ModBlockItemIds.FIR_PLANKS, FirPlanksBlock::new, BlockBehaviour.Properties.of());
-    public static final Block FIR_LOG = register(ModBlockItemIds.FIR_LOG, RotatedPillarBlock::new, BlockBehaviour.Properties.of());
+    public static final Block FIR_LOG = register(ModBlockItemIds.FIR_LOG, FirLogBlock::new, BlockBehaviour.Properties.of());
 
-        private static Block register(ResourceKey<Block> id, Function<BlockBehaviour.Properties, Block> blockFactory, BlockBehaviour.Properties properties) {
+    private static Block register(ResourceKey<Block> id, Function<BlockBehaviour.Properties, Block> blockFactory, BlockBehaviour.Properties properties) {
             // Create the block instance
             Block block = blockFactory.apply(properties.setId(id));
 
