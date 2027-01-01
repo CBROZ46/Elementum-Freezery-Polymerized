@@ -21,8 +21,8 @@ public class FirPlanksBlock extends Block implements PolymerTexturedBlock {
         super(properties.sound(BlockSoundSets.WOOD).strength(2f, 3f).ignitedByLava().instrument(NoteBlockInstrument.BASS));
 
         this.polymerBlockState = PolymerBlockResourceUtils.requestBlock(
-            BlockModelType.FULL_BLOCK,
-            PolymerBlockModel.of(FreezeryPolymer.id("block/fir_planks")));
+                BlockModelType.FULL_BLOCK,
+                PolymerBlockModel.of(FreezeryPolymer.id("block/fir_planks")));
 
         FlammableBlockRegistry.getDefaultInstance().add(this, 5, 20);
     }
