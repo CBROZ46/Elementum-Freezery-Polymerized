@@ -1,5 +1,6 @@
 package com.cbroz46.freezery;
 
+import com.cbroz46.freezery.init.FreezeryModBlocks;
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.Identifier;
@@ -17,6 +18,7 @@ public class FreezeryPolymer implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
+		FreezeryModBlocks.initialize();
 		// This code runs as soon as Minecraft is in a mod-load-ready state.
 		// However, some things (like resources) may still be uninitialized.
 		// Proceed with mild caution.

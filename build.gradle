@@ -20,6 +20,8 @@ dependencies {
 	// Fabric API. This is technically optional, but you probably want it anyway.
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 	implementation "eu.pb4:polymer-core:0.19.1+26.4.1"
+	implementation "eu.pb4:polymer-common:0.19.1+26.4.1"
+	implementation "eu.pb4:polymer-blocks:0.19.1+26.4.1"
 	implementation "eu.pb4:polymer-resource-pack:0.19.1+26.4.1"
 	implementation "eu.pb4:polymer-autohost:0.19.1+26.4.1"
 }
