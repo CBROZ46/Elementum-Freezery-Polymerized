@@ -8,6 +8,7 @@ import net.minecraft.resources.Identifier;
 public class ModBlockItemIds {
     public static final BlockItemId FIR_PLANKS = create("fir_planks");
     public static final BlockItemId FIR_LOG = create("fir_log");
+    public static final BlockItemId STRIPPED_FIR_LOG = create("stripped_fir_log");
 
     private static BlockItemId create(String name) {
         Identifier id = FreezeryPolymer.id(name);

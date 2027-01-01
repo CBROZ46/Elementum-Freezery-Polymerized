@@ -19,6 +19,7 @@ import java.util.function.Function;
 public class FreezeryModBlocks {
     public static final Block FIR_PLANKS = register(ModBlockItemIds.FIR_PLANKS, FirPlanksBlock::new, BlockBehaviour.Properties.of());
     public static final Block FIR_LOG = register(ModBlockItemIds.FIR_LOG, FirLogBlock::new, BlockBehaviour.Properties.of());
+    public static final Block STRIPPED_FIR_LOG = register(ModBlockItemIds.STRIPPED_FIR_LOG, FirLogBlock::new, BlockBehaviour.Properties.of());
 
     private static Block register(ResourceKey<Block> id, Function<BlockBehaviour.Properties, Block> blockFactory, BlockBehaviour.Properties properties) {
             // Create the block instance
